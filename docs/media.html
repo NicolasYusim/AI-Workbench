@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Films and media kit · AI Workbench</title>
+    <meta name="description" content="Watch the films and download artwork, captions and press notes." />
+    <meta name="referrer" content="no-referrer" />
+    <meta property="og:title" content="AI Workbench · Media kit" />
+    <meta
+      property="og:description"
+      content="Watch the films and download artwork, captions and press notes."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://nicolasyusim.github.io/AI-Workbench/media/social.jpg" />
+    <meta
+      property="og:image:alt"
+      content="Python is highlighted twice on a template in a blue folder."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:url" content="https://nicolasyusim.github.io/AI-Workbench/media.html" />
+    <link rel="canonical" href="https://nicolasyusim.github.io/AI-Workbench/media.html" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="player.js"></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <a href="#main" class="skip">Skip to content</a>
+      <header>
+        <a class="brand" href="./"><img src="mark.svg" alt="" />AI Workbench</a>
+        <nav aria-label="Main">
+          <a href="./">Home</a><a href="#artwork">Artwork</a
+          ><a class="button primary" href="media/press.zip" download>Download kit ↓</a>
+        </nav>
+      </header>
+      <main id="main">
+        <section id="films">
+          <div class="tag">Films and media kit</div>
+          <h1>One edit. Both places updated.</h1>
+          <div class="grid">
+            <div class="stack">
+              <p>
+                AI Workbench features YourPrompts 1.0, a desktop library for reusable prompts. Fill in a
+                template offline and copy the result into the chat you use.
+              </p>
+              <div class="chips" role="group" aria-label="Choose a film">
+                <button data-key="launch" aria-pressed="true">Launch</button
+                ><button data-key="vertical">Vertical</button
+                ><button data-key="walkthrough">Walkthrough</button><button data-key="loop">Loop</button>
+              </div>
+              <small id="description" role="status">20s · 1920 × 1080 · Music</small>
+              <div class="actions">
+                <a id="mp4" href="media/launch.mp4" download>Save film ↓</a
+                ><a id="vtt" href="media/launch.vtt" download>VTT ↓</a
+                ><a id="srt" href="media/launch.srt" download>SRT ↓</a>
+              </div>
+            </div>
+            <div class="player">
+              <video
+                controls
+                playsinline
+                preload="metadata"
+                poster="media/landscape.jpg"
+                src="media/launch.mp4"
+                aria-label="Launch film"
+              >
+                <track kind="captions" srclang="en" label="English" src="media/launch.vtt" />
+              </video>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="button primary" href="./#try">Try a template →</a
+            ><a href="./#download">Download and compatibility</a
+            ><a href="media/press.txt">Press notes and sample copy</a>
+          </div>
+        </section>
+        <section id="artwork">
+          <div class="tag">Artwork and screenshots</div>
+          <h2>Download an individual asset.</h2>
+          <p>
+            Choose a poster, a screenshot or one of the five slides. The full kit also includes the
+            films, captions, marks, font notices and suggested copy.
+          </p>
+          <div class="gallery">
+            <a download href="media/social.jpg"
+              ><img src="media/social.jpg" alt="" loading="lazy" />GitHub preview ↓</a
+            ><a download href="media/portrait.jpg"
+              ><img src="media/portrait.jpg" alt="" loading="lazy" />Portrait poster ↓</a
+            ><a download href="media/landscape.jpg"
+              ><img src="media/landscape.jpg" alt="" loading="lazy" />Landscape poster ↓</a
+            ><a download href="media/desktop.jpg"
+              ><img src="media/desktop.jpg" alt="" loading="lazy" />Desktop site ↓</a
+            ><a download href="media/mobile.jpg"
+              ><img src="media/mobile.jpg" alt="" loading="lazy" />Mobile site ↓</a
+            ><a download href="media/cover.jpg"
+              ><img src="media/cover.jpg" alt="" loading="lazy" />README cover ↓</a
+            ><a download href="media/review.jpg"
+              ><img src="media/review.jpg" alt="" loading="lazy" />Code template ↓</a
+            ><a download href="media/release.jpg"
+              ><img src="media/release.jpg" alt="" loading="lazy" />Release notes ↓</a
+            ><a download href="media/library.webp"
+              ><img src="media/library.webp" alt="" loading="lazy" />Desktop application ↓</a
+            ><a download href="mark.svg"><img src="mark.svg" alt="" loading="lazy" />Project mark ↓</a
+            ><a download href="media/slide-1.jpg"
+              ><img src="media/slide-1.jpg" alt="" loading="lazy" />Slide 01 ↓</a
+            ><a download href="media/slide-2.jpg"
+              ><img src="media/slide-2.jpg" alt="" loading="lazy" />Slide 02 ↓</a
+            ><a download href="media/slide-3.jpg"
+              ><img src="media/slide-3.jpg" alt="" loading="lazy" />Slide 03 ↓</a
+            ><a download href="media/slide-4.jpg"
+              ><img src="media/slide-4.jpg" alt="" loading="lazy" />Slide 04 ↓</a
+            ><a download href="media/slide-5.jpg"
+              ><img src="media/slide-5.jpg" alt="" loading="lazy" />Slide 05 ↓</a
+            >
+          </div>
+          <div class="actions">
+            <a download class="button primary" href="media/press.zip">Download full kit ↓</a
+            ><a download href="media/replay.webp">Animated cover ↓</a>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <a href="./" class="brand"><img src="mark.svg" alt="" />AI Workbench</a>
+        <nav aria-label="More">
+          <a href="https://nicolasyusim.github.io/Evidence-First-AI/">Evidence-First AI ↗</a
+          ><a href="media.html">Films &amp; media kit</a
+          ><a href="https://github.com/NicolasYusim/AI-Workbench">GitHub ↗</a>
+        </nav>
+        <small
+          >Typefaces · <a href="fonts/manrope-OFL.txt">Manrope</a> and
+          <a href="fonts/plex-OFL.txt">IBM Plex Mono</a></small
+        >
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:02,000
+Explore AI Workbench.
+
+2
+00:00:02,000 --> 00:00:05,000
+The field appears twice in one prompt.
+
+3
+00:00:05,000 --> 00:00:08,000
+Switch to Rust. Both mentions update.
+
+4
+00:00:08,000 --> 00:00:10,000
+Copy the finished text.
+
+5
+00:00:10,000 --> 00:00:13,000
+Open the release notes template.
+
+6
+00:00:13,000 --> 00:00:16,000
+Change the audience to support staff.
+
+7
+00:00:16,000 --> 00:00:20,000
+Organize saved prompts in the desktop library.

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AI Workbench · YourPrompts</title>
+    <meta
+      name="description"
+      content="Try a reusable prompt in your browser. Fill in a field once, then copy the finished text into any chat with YourPrompts."
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta property="og:title" content="AI Workbench" />
+    <meta
+      property="og:description"
+      content="Try a reusable prompt in your browser. Fill in a field once, then copy the finished text into any chat with YourPrompts."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://nicolasyusim.github.io/AI-Workbench/media/social.jpg" />
+    <meta
+      property="og:image:alt"
+      content="Python is highlighted twice on a template in a blue folder."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:url" content="https://nicolasyusim.github.io/AI-Workbench/" />
+    <link rel="canonical" href="https://nicolasyusim.github.io/AI-Workbench/" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="art.js"></script>
+    <script defer src="app.js"></script>
+    <script defer src="motion.js"></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <a href="#main" class="skip">Skip to content</a>
+      <header>
+        <a class="brand" href="./"><img src="mark.svg" alt="" />AI Workbench</a>
+        <nav aria-label="Main">
+          <a href="#try">Try it</a><a href="#library">Library</a><a href="media.html">Media kit</a
+          ><a class="button" href="#download">Download ↓</a>
+        </nav>
+      </header>
+      <main id="main">
+        <section class="hero">
+          <div>
+            <div class="tag">YourPrompts / Desktop library</div>
+            <h1>One edit.<br />Both places<br /><span>updated.</span></h1>
+            <p class="lead">
+              Save your prompts on your computer. Fill in a template once, preview every change and copy
+              the result into the chat you already use.
+            </p>
+            <div class="actions">
+              <a class="primary button" href="#try">Try a template ↓</a
+              ><a class="button" href="media.html">▷ Watch 20s</a>
+            </div>
+          </div>
+          <figure class="art" aria-hidden="true"><canvas width="1320" height="1080"></canvas></figure>
+        </section>
+        <section id="try">
+          <div class="tag">01 / Interactive sample</div>
+          <h2>Change a field. <span>Watch both matches.</span></h2>
+          <p>
+            Start with a sample or write your own. A name inside double braces creates a field. Repeating
+            it reuses the same value.
+          </p>
+          <div class="chips examples" role="group" aria-label="Sample templates">
+            <button data-example="0" aria-pressed="true">Code review</button
+            ><button data-example="1" aria-pressed="false">Release notes</button
+            ><button data-example="2" aria-pressed="false">Translation</button
+            ><button data-example="3" aria-pressed="false">My template</button>
+          </div>
+          <div class="grid bench">
+            <div class="paper stack">
+              <div class="bar">
+                <label for="source"><strong>Template</strong></label
+                ><button id="reset">Reset sample</button>
+              </div>
+              <textarea id="source" autocomplete="off" spellcheck="false" rows="4" maxlength="1200">
+Review this {{code}} code. Show the fix in {{code}}.</textarea>
+              <div id="fields" class="stack"></div>
+              <div class="chips" id="choices" role="group" aria-label="Suggested values"></div>
+              <small id="hint"
+                >This sample runs in this tab. The page does not save or send your text.</small
+              >
+            </div>
+            <div class="stack preview">
+              <div id="count" class="tag">1 field / 2 matches</div>
+              <div id="output" role="status" aria-live="polite" aria-atomic="true">
+                Review this <mark>Python</mark> code. Show the fix in <mark>Python</mark>.
+              </div>
+              <div class="actions">
+                <button id="copy" class="primary">Copy final text</button
+                ><span role="status" id="copied"></span>
+              </div>
+              <small
+                >The desktop app stores your library locally. The browser sample only fills in
+                text.</small
+              >
+            </div>
+          </div>
+        </section>
+        <section id="library" class="grid">
+          <div>
+            <div class="tag">02 / The desktop app</div>
+            <h2>Find the prompt you wrote last week.</h2>
+            <p>
+              Group prompts by project, tag them by task and star the ones you reach for every day.
+              Search by name, fill in the fields offline and paste into a chat or a local model.
+            </p>
+            <div class="actions">
+              <a class="button primary" href="#download">Get YourPrompts ↓</a
+              ><a href="https://github.com/NicolasYusim/YourPrompts">Product guide ↗</a>
+            </div>
+          </div>
+          <figure>
+            <a href="media/library.webp"
+              ><img
+                class="media"
+                src="media/library.webp"
+                width="1920"
+                height="1204"
+                loading="lazy"
+                alt="YourPrompts library with the Bug buster template open and Python highlighted twice."
+            /></a>
+            <figcaption>
+              Actual desktop interface · <a href="media/library.webp">View full size ↗</a>
+            </figcaption>
+          </figure>
+        </section>
+        <section id="download">
+          <div class="tag">03 / YourPrompts 1.0</div>
+          <h2>Keep your library on your device.</h2>
+          <p>
+            Use the desktop library without an account. The interface is available in English, French and
+            Russian. Choose your system below.
+          </p>
+          <div class="systems">
+            <article class="paper stack">
+              <h3>macOS</h3>
+              <small>DMG in ZIP · 99.6 MB</small>
+              <p>Unzip the file, then open YourPrompts.dmg.</p>
+              <a
+                class="button primary"
+                href="https://raw.githubusercontent.com/NicolasYusim/YourPrompts/b9a6d7c54f67831f4d30c5cb3e485dff2b486e5d/macOS/YourPrompts.dmg.zip"
+                >Download for Mac ↓</a
+              >
+            </article>
+            <article class="paper stack">
+              <h3>Windows</h3>
+              <small>EXE in ZIP · 70.8 MB</small>
+              <p>Unzip the file, then open YourPrompts.exe.</p>
+              <a
+                class="button primary"
+                href="https://raw.githubusercontent.com/NicolasYusim/YourPrompts/b9a6d7c54f67831f4d30c5cb3e485dff2b486e5d/Windows/YourPrompts.exe.zip"
+                >Download for Windows ↓</a
+              >
+            </article>
+            <article class="paper stack">
+              <h3>Linux</h3>
+              <small>7-Zip · 100 + 78.2 MB</small>
+              <p>Save both parts together. Open the .001 file with 7-Zip.</p>
+              <div class="chips">
+                <a
+                  class="button primary"
+                  href="https://raw.githubusercontent.com/NicolasYusim/YourPrompts/b9a6d7c54f67831f4d30c5cb3e485dff2b486e5d/Linux/YourPrompts.7z.001"
+                  >Part 1 ↓</a
+                ><a
+                  class="button"
+                  href="https://raw.githubusercontent.com/NicolasYusim/YourPrompts/b9a6d7c54f67831f4d30c5cb3e485dff2b486e5d/Linux/YourPrompts.7z.002"
+                  >Part 2 ↓</a
+                >
+              </div>
+            </article>
+          </div>
+          <p>
+            These links point to a
+            <a
+              href="https://github.com/NicolasYusim/YourPrompts/tree/b9a6d7c54f67831f4d30c5cb3e485dff2b486e5d"
+              >fixed snapshot of the published files</a
+            >. Check the <a href="SHA256SUMS.txt">SHA-256 checksums</a> before opening. Use these hashes to
+            check file integrity. Publisher signatures remain unverified.
+          </p>
+          <details>
+            <summary>Which OS versions and processors are supported?</summary>
+            <p>
+              The publisher lists macOS, Windows and Linux. Minimum OS versions, CPU architectures and
+              signing status are unconfirmed. Check the
+              <a href="https://github.com/NicolasYusim/YourPrompts#download">product page</a> for
+              updates. Keep system security checks enabled.
+            </p>
+          </details>
+          <details>
+            <summary>What stays on my computer?</summary>
+            <p>
+              The desktop app lets you edit templates offline. This browser page makes no model calls. If
+              you paste text into an external chat, the service you choose handles that text under its
+              own terms.
+            </p>
+          </details>
+          <details>
+            <summary>Can I redistribute the app?</summary>
+            <p>
+              The public download includes third-party notices. They cover those components only.
+              Check the publisher’s terms before redistributing YourPrompts.
+            </p>
+          </details>
+          <details>
+            <summary>Where can I get help?</summary>
+            <p>
+              <a href="https://github.com/NicolasYusim/YourPrompts/issues">Report an app issue</a> with
+              your operating system and steps to reproduce. Use fictional examples. For bundled software
+              attributions, read the
+              <a href="https://github.com/NicolasYusim/YourPrompts/blob/main/THIRD_PARTY_LICENSES.txt"
+                >third-party notices</a
+              >.
+            </p>
+          </details>
+          <div class="actions">
+            <a href="media.html">Films and media kit →</a
+            ><a href="https://github.com/NicolasYusim/AI-Workbench">View on GitHub ↗</a>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <a href="./" class="brand"><img src="mark.svg" alt="" />AI Workbench</a>
+        <nav aria-label="More">
+          <a href="https://nicolasyusim.github.io/Evidence-First-AI/">Evidence-First AI ↗</a
+          ><a href="media.html">Films &amp; media kit</a
+          ><a href="https://github.com/NicolasYusim/AI-Workbench">GitHub ↗</a>
+        </nav>
+        <small
+          >Typefaces · <a href="fonts/manrope-OFL.txt">Manrope</a> and
+          <a href="fonts/plex-OFL.txt">IBM Plex Mono</a></small
+        >
+      </footer>
+    </div>
+  </body>
+</html>

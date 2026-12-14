@@ -1,0 +1,26 @@
+AI Workbench  /  Press kit
+
+https://nicolasyusim.github.io/AI-Workbench/
+https://github.com/NicolasYusim/AI-Workbench
+
+Short description
+AI Workbench features YourPrompts, a desktop library for reusable prompts. Fill in a template offline and copy the result into the chat you use.
+
+Suggested post
+Change Python to Rust in a single field and watch two mentions update. Then try the same idea with release notes for customers and support staff. No account needed for the browser demo.
+https://nicolasyusim.github.io/AI-Workbench/#try
+
+Image description
+A frosted folder holds a template. Python is highlighted in both positions controlled by a single field.
+
+Notes for editors
+The website demonstrates template substitution. The desktop app is a separate download. Only library.webp shows the installed app. Text stays in the browser sample until the user copies it elsewhere. The desktop app can edit templates offline. Privacy in an external chat depends on that service.
+
+Files
+Launch 20s and vertical 15s include an original instrumental score. Walkthrough 20s and loop 5s are silent. Use matching VTT or SRT files for captions. Slides 1 through 5 form a sequence. The mark appears on the covers. Font notices are separate in fonts/.
+Manrope and IBM Plex Mono are distributed under the SIL Open Font License. Their authors are credited in the font notices.
+
+YourPrompts 1.0
+For available downloads, checksums, compatibility and third-party notices, see
+https://nicolasyusim.github.io/AI-Workbench/#download
+The films show the browser demo and artwork. The app screenshot is marked separately. Consult the publisher for redistribution terms.

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <title>First impressions</title>
+    <link rel="stylesheet" href="site.css" />
+    <style>
+      main { max-width: 850px; padding: clamp(24px, 6vh, 70px) 0; }
+      [hidden] { display: none !important; }
+      h1 { font-size: clamp(30px, 5vw, 50px); }
+      img { display: block; width: 100%; height: auto; }
+      #sample { font: 16px/1.6 system-ui, sans-serif; }
+      #sample a { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <div id="intro">
+        <div class="tag">First impressions</div>
+        <h1>Take a quick look.</h1>
+        <p>Look at a project for five seconds. When it disappears, tell the person with you what you remember. This page collects no answers.</p>
+        <div class="actions">
+          <button class="primary" id="start">Start five seconds</button>
+          <button id="untimed">View without a timer</button>
+        </div>
+        <p id="note" role="status"></p>
+        <noscript>Enable JavaScript for the timer or <a href="./">open the project</a>.</noscript>
+      </div>
+      <div id="sample" hidden>
+        <h1 tabindex="-1">AI Workbench</h1>
+        <a href="./#try"><img id="cover" width="1600" height="850" alt="One field controls both highlighted words in a prompt." /></a>
+        <p><strong><a href="./#try">Try a template in your browser</a></strong> · <a href="./#download">Download YourPrompts 1.0</a> · <a href="media.html">Watch the 20s film</a></p>
+      </div>
+      <div id="recall" hidden>
+        <div class="tag">First impressions</div>
+        <h1 tabindex="-1">What changed?</h1>
+        <p>What could you use this for? Where would you click to try it?</p>
+        <div class="actions"><button class="primary" id="again">Show the project again</button></div>
+      </div>
+    </main>
+    <script>
+      const el = (id) => document.getElementById(id)
+      function show(id) {
+        for (const name of ['intro', 'sample', 'recall']) el(name).hidden = name !== id
+        el(id).querySelector('h1').focus()
+        window.scrollTo(0, 0)
+      }
+      async function run(timed) {
+        el('start').disabled = el('untimed').disabled = true
+        el('note').textContent = 'Loading…'
+        const cover = el('cover')
+        const still = matchMedia('(prefers-reduced-motion: reduce)').matches
+        cover.src = still ? 'media/cover.jpg' : 'media/replay.webp'
+        try {
+          await cover.decode()
+        } catch {
+          el('note').textContent = 'The cover could not load. Please try again.'
+          el('start').disabled = el('untimed').disabled = false
+          return
+        }
+        el('sample').inert = timed
+        show('sample')
+        if (timed) {
+          setTimeout(() => {
+            el('sample').inert = false
+            show('recall')
+          }, 5000)
+        }
+      }
+      el('start').onclick = () => run(true)
+      el('untimed').onclick = () => run(false)
+      el('again').onclick = () => show('sample')
+    </script>
+  </body>
+</html>
